@@ -1,0 +1,184 @@
+2025-08-13 18:10:59,578 - __main__ - INFO - ============================================================
+2025-08-13 18:10:59,578 - __main__ - INFO - 🚀 向量資料庫同步腳本開始執行
+2025-08-13 18:10:59,579 - __main__ - INFO - ============================================================
+2025-08-13 18:10:59,579 - __main__ - INFO - 📁 使用資料庫檔案: sales_cube.db
+2025-08-13 18:10:59,580 - models.hybrid_data_manager - INFO - SQL 資料管理器初始化完成
+2025-08-13 18:10:59,589 - models.vector_database_manager - INFO - Qdrant 客戶端初始化成功 (內存模式)
+2025-08-13 18:10:59,590 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-13 18:11:03,709 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-13 18:11:04,244 - models.vector_database_manager - INFO - 文字嵌入模型載入成功: all-MiniLM-L6-v2
+2025-08-13 18:11:04,252 - models.vector_database_manager - INFO - 集合 'products' 創建成功
+2025-08-13 18:11:04,253 - models.vector_database_manager - INFO - 集合 'customers' 創建成功
+2025-08-13 18:11:04,253 - models.vector_database_manager - INFO - 集合 'sales_events' 創建成功
+2025-08-13 18:11:04,254 - models.vector_database_manager - INFO - 集合 'time_series' 創建成功
+2025-08-13 18:11:04,254 - models.hybrid_data_manager - INFO - 向量資料庫管理器初始化完成
+2025-08-13 18:11:04,254 - models.hybrid_data_manager - INFO - 開始同步資料到向量資料庫...
+2025-08-13 18:11:07,953 - models.vector_database_manager - INFO - 成功插入 5 個向量到集合 'products'
+2025-08-13 18:11:07,954 - models.hybrid_data_manager - INFO - 成功同步 5 個產品到向量資料庫
+2025-08-13 18:11:09,274 - models.vector_database_manager - INFO - 成功插入 4 個向量到集合 'customers'
+2025-08-13 18:11:09,274 - models.hybrid_data_manager - INFO - 成功同步 4 個客戶到向量資料庫
+2025-08-13 18:11:09,279 - models.hybrid_data_manager - WARNING - 沒有找到銷售事件數據
+2025-08-13 18:11:09,279 - models.hybrid_data_manager - INFO - 資料同步完成
+2025-08-13 18:11:09,279 - models.hybrid_data_manager - INFO - 向量資料庫同步完成
+2025-08-13 18:11:09,279 - __main__ - INFO - ✅ 混合資料管理器初始化成功
+2025-08-13 18:11:09,279 - __main__ - INFO - 🔍 檢查資料庫狀態...
+2025-08-13 18:11:09,279 - __main__ - INFO - 📊 檢查 SQLite 資料庫...
+2025-08-13 18:11:09,281 - __main__ - INFO - ✅ 時間維度數據檢查完成：
+2025-08-13 18:11:09,281 - __main__ - INFO -    2022年: 12個月, 365筆記錄
+2025-08-13 18:11:09,281 - __main__ - INFO -    日期範圍: 2022-01-01 到 2022-12-31
+2025-08-13 18:11:09,281 - __main__ - INFO -    2023年: 12個月, 365筆記錄
+2025-08-13 18:11:09,281 - __main__ - INFO -    日期範圍: 2023-01-01 到 2023-12-31
+2025-08-13 18:11:09,282 - __main__ - INFO -    2024年: 12個月, 366筆記錄
+2025-08-13 18:11:09,282 - __main__ - INFO -    日期範圍: 2024-01-01 到 2024-12-31
+2025-08-13 18:11:09,282 - __main__ - INFO -    2025年: 12個月, 365筆記錄
+2025-08-13 18:11:09,282 - __main__ - INFO -    日期範圍: 2025-01-01 到 2025-12-31
+2025-08-13 18:11:09,285 - __main__ - INFO - ✅ 銷售事實表數據檢查完成：
+2025-08-13 18:11:09,285 - __main__ - INFO -    總銷售記錄: 3,000.0 筆
+2025-08-13 18:11:09,285 - __main__ - INFO -    總銷售金額: 151,414,913.60 元
+2025-08-13 18:11:09,285 - __main__ - INFO -    有銷售的月份: 48.0 個月
+2025-08-13 18:11:09,286 - __main__ - INFO - ✅ 產品數據: 5 個產品
+2025-08-13 18:11:09,286 - __main__ - INFO - ✅ 客戶數據: 4 個客戶
+2025-08-13 18:11:09,286 - __main__ - INFO - ✅ 員工數據: 3 個員工
+2025-08-13 18:11:09,286 - __main__ - INFO - ✅ 地區數據: 3 個地區
+2025-08-13 18:11:09,286 - __main__ - INFO - 🚀 開始同步向量資料庫...
+2025-08-13 18:11:09,286 - __main__ - INFO - 📦 同步產品數據...
+2025-08-13 18:11:09,343 - models.vector_database_manager - INFO - 成功插入 5 個向量到集合 'products'
+2025-08-13 18:11:09,343 - models.hybrid_data_manager - INFO - 成功同步 5 個產品到向量資料庫
+2025-08-13 18:11:09,343 - __main__ - INFO - 👥 同步客戶數據...
+2025-08-13 18:11:09,392 - models.vector_database_manager - INFO - 成功插入 4 個向量到集合 'customers'
+2025-08-13 18:11:09,392 - models.hybrid_data_manager - INFO - 成功同步 4 個客戶到向量資料庫
+2025-08-13 18:11:09,393 - __main__ - INFO - 💰 同步銷售事件數據...
+2025-08-13 18:11:09,394 - models.hybrid_data_manager - WARNING - 沒有找到銷售事件數據
+2025-08-13 18:11:09,394 - __main__ - INFO - ✅ 向量資料庫同步完成！
+2025-08-13 18:11:09,402 - __main__ - INFO - 🔍 檢查向量資料庫狀態...
+2025-08-13 18:11:09,405 - __main__ - INFO - ✅ 向量資料庫狀態檢查完成：
+2025-08-13 18:11:09,405 - __main__ - INFO -    產品集合: 0 個向量
+2025-08-13 18:11:09,405 - __main__ - INFO -    客戶集合: 0 個向量
+2025-08-13 18:11:09,405 - __main__ - INFO -    銷售事件集合: 0 個向量
+2025-08-13 18:11:09,405 - __main__ - INFO - ============================================================
+2025-08-13 18:11:09,405 - __main__ - INFO - 🎯 向量資料庫同步腳本執行完成！
+2025-08-13 18:11:09,406 - __main__ - INFO - ============================================================
+2025-08-13 18:12:30,764 - __main__ - INFO - ============================================================
+2025-08-13 18:12:30,764 - __main__ - INFO - 🚀 向量資料庫同步腳本開始執行
+2025-08-13 18:12:30,764 - __main__ - INFO - ============================================================
+2025-08-13 18:12:30,764 - __main__ - INFO - 📁 使用資料庫檔案: sales_cube.db
+2025-08-13 18:12:30,764 - models.hybrid_data_manager - INFO - SQL 資料管理器初始化完成
+2025-08-13 18:12:30,769 - models.vector_database_manager - INFO - Qdrant 客戶端初始化成功 (內存模式)
+2025-08-13 18:12:30,769 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-13 18:12:35,935 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-13 18:12:36,302 - models.vector_database_manager - INFO - 文字嵌入模型載入成功: all-MiniLM-L6-v2
+2025-08-13 18:12:36,305 - models.vector_database_manager - INFO - 集合 'products' 創建成功
+2025-08-13 18:12:36,305 - models.vector_database_manager - INFO - 集合 'customers' 創建成功
+2025-08-13 18:12:36,305 - models.vector_database_manager - INFO - 集合 'sales_events' 創建成功
+2025-08-13 18:12:36,305 - models.vector_database_manager - INFO - 集合 'time_series' 創建成功
+2025-08-13 18:12:36,306 - models.hybrid_data_manager - INFO - 向量資料庫管理器初始化完成
+2025-08-13 18:12:36,306 - models.hybrid_data_manager - INFO - 開始同步資料到向量資料庫...
+2025-08-13 18:12:37,534 - models.vector_database_manager - INFO - 成功插入 5 個向量到集合 'products'
+2025-08-13 18:12:37,534 - models.hybrid_data_manager - INFO - 成功同步 5 個產品到向量資料庫
+2025-08-13 18:12:37,898 - models.vector_database_manager - INFO - 成功插入 4 個向量到集合 'customers'
+2025-08-13 18:12:37,899 - models.hybrid_data_manager - INFO - 成功同步 4 個客戶到向量資料庫
+2025-08-13 18:12:37,917 - models.hybrid_data_manager - WARNING - 沒有找到銷售事件數據
+2025-08-13 18:12:37,918 - models.hybrid_data_manager - INFO - 資料同步完成
+2025-08-13 18:12:37,918 - models.hybrid_data_manager - INFO - 向量資料庫同步完成
+2025-08-13 18:12:37,918 - __main__ - INFO - ✅ 混合資料管理器初始化成功
+2025-08-13 18:12:37,918 - __main__ - INFO - 🔍 檢查資料庫狀態...
+2025-08-13 18:12:37,918 - __main__ - INFO - 📊 檢查 SQLite 資料庫...
+2025-08-13 18:12:37,925 - __main__ - INFO - ✅ 時間維度數據檢查完成：
+2025-08-13 18:12:37,925 - __main__ - INFO -    2022年: 12個月, 365筆記錄
+2025-08-13 18:12:37,925 - __main__ - INFO -    日期範圍: 2022-01-01 到 2022-12-31
+2025-08-13 18:12:37,926 - __main__ - INFO -    2023年: 12個月, 365筆記錄
+2025-08-13 18:12:37,926 - __main__ - INFO -    日期範圍: 2023-01-01 到 2023-12-31
+2025-08-13 18:12:37,926 - __main__ - INFO -    2024年: 12個月, 366筆記錄
+2025-08-13 18:12:37,926 - __main__ - INFO -    日期範圍: 2024-01-01 到 2024-12-31
+2025-08-13 18:12:37,926 - __main__ - INFO -    2025年: 12個月, 365筆記錄
+2025-08-13 18:12:37,926 - __main__ - INFO -    日期範圍: 2025-01-01 到 2025-12-31
+2025-08-13 18:12:37,934 - __main__ - INFO - ✅ 銷售事實表數據檢查完成：
+2025-08-13 18:12:37,934 - __main__ - INFO -    總銷售記錄: 3,000.0 筆
+2025-08-13 18:12:37,935 - __main__ - INFO -    總銷售金額: 151,414,913.60 元
+2025-08-13 18:12:37,935 - __main__ - INFO -    有銷售的月份: 48.0 個月
+2025-08-13 18:12:37,936 - __main__ - INFO - ✅ 產品數據: 5 個產品
+2025-08-13 18:12:37,937 - __main__ - INFO - ✅ 客戶數據: 4 個客戶
+2025-08-13 18:12:37,938 - __main__ - INFO - ✅ 員工數據: 3 個員工
+2025-08-13 18:12:37,938 - __main__ - INFO - ✅ 地區數據: 3 個地區
+2025-08-13 18:12:37,938 - __main__ - INFO - 🚀 開始同步向量資料庫...
+2025-08-13 18:12:37,938 - __main__ - INFO - 📦 同步產品數據...
+2025-08-13 18:12:38,071 - models.vector_database_manager - INFO - 成功插入 5 個向量到集合 'products'
+2025-08-13 18:12:38,072 - models.hybrid_data_manager - INFO - 成功同步 5 個產品到向量資料庫
+2025-08-13 18:12:38,072 - __main__ - INFO - 👥 同步客戶數據...
+2025-08-13 18:12:38,144 - models.vector_database_manager - INFO - 成功插入 4 個向量到集合 'customers'
+2025-08-13 18:12:38,145 - models.hybrid_data_manager - INFO - 成功同步 4 個客戶到向量資料庫
+2025-08-13 18:12:38,145 - __main__ - INFO - 💰 同步銷售事件數據...
+2025-08-13 18:12:38,146 - models.hybrid_data_manager - WARNING - 沒有找到銷售事件數據
+2025-08-13 18:12:38,146 - __main__ - INFO - ✅ 向量資料庫同步完成！
+2025-08-13 18:12:38,146 - __main__ - INFO - 🔍 檢查向量資料庫狀態...
+2025-08-13 18:12:38,148 - __main__ - INFO - ✅ 向量資料庫狀態檢查完成：
+2025-08-13 18:12:38,148 - __main__ - INFO -    產品集合: 0 個向量
+2025-08-13 18:12:38,148 - __main__ - INFO -    客戶集合: 0 個向量
+2025-08-13 18:12:38,148 - __main__ - INFO -    銷售事件集合: 0 個向量
+2025-08-13 18:12:38,148 - __main__ - INFO - ============================================================
+2025-08-13 18:12:38,148 - __main__ - INFO - 🎯 向量資料庫同步腳本執行完成！
+2025-08-13 18:12:38,149 - __main__ - INFO - ============================================================
+2025-08-13 18:13:27,167 - __main__ - INFO - ============================================================
+2025-08-13 18:13:27,168 - __main__ - INFO - 🚀 向量資料庫同步腳本開始執行
+2025-08-13 18:13:27,168 - __main__ - INFO - ============================================================
+2025-08-13 18:13:27,168 - __main__ - INFO - 📁 使用資料庫檔案: sales_cube.db
+2025-08-13 18:13:27,168 - models.hybrid_data_manager - INFO - SQL 資料管理器初始化完成
+2025-08-13 18:13:27,172 - models.vector_database_manager - INFO - Qdrant 客戶端初始化成功 (內存模式)
+2025-08-13 18:13:27,173 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-13 18:13:31,736 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-13 18:13:32,052 - models.vector_database_manager - INFO - 文字嵌入模型載入成功: all-MiniLM-L6-v2
+2025-08-13 18:13:32,055 - models.vector_database_manager - INFO - 集合 'products' 創建成功
+2025-08-13 18:13:32,055 - models.vector_database_manager - INFO - 集合 'customers' 創建成功
+2025-08-13 18:13:32,056 - models.vector_database_manager - INFO - 集合 'sales_events' 創建成功
+2025-08-13 18:13:32,056 - models.vector_database_manager - INFO - 集合 'time_series' 創建成功
+2025-08-13 18:13:32,056 - models.hybrid_data_manager - INFO - 向量資料庫管理器初始化完成
+2025-08-13 18:13:32,056 - models.hybrid_data_manager - INFO - 開始同步資料到向量資料庫...
+2025-08-13 18:13:32,671 - models.vector_database_manager - INFO - 成功插入 5 個向量到集合 'products'
+2025-08-13 18:13:32,672 - models.hybrid_data_manager - INFO - 成功同步 5 個產品到向量資料庫
+2025-08-13 18:13:32,809 - models.vector_database_manager - INFO - 成功插入 4 個向量到集合 'customers'
+2025-08-13 18:13:32,809 - models.hybrid_data_manager - INFO - 成功同步 4 個客戶到向量資料庫
+2025-08-13 18:13:33,209 - models.vector_database_manager - INFO - 成功插入 3000 個向量到集合 'sales_events'
+2025-08-13 18:13:33,210 - models.hybrid_data_manager - INFO - 成功同步 3000 個銷售事件到向量資料庫
+2025-08-13 18:13:33,211 - models.hybrid_data_manager - INFO - 數據時間範圍：2022-01-01 到 2025-12-31
+2025-08-13 18:13:33,215 - models.hybrid_data_manager - INFO - 資料同步完成
+2025-08-13 18:13:33,215 - models.hybrid_data_manager - INFO - 向量資料庫同步完成
+2025-08-13 18:13:33,215 - __main__ - INFO - ✅ 混合資料管理器初始化成功
+2025-08-13 18:13:33,215 - __main__ - INFO - 🔍 檢查資料庫狀態...
+2025-08-13 18:13:33,215 - __main__ - INFO - 📊 檢查 SQLite 資料庫...
+2025-08-13 18:13:33,217 - __main__ - INFO - ✅ 時間維度數據檢查完成：
+2025-08-13 18:13:33,217 - __main__ - INFO -    2022年: 12個月, 365筆記錄
+2025-08-13 18:13:33,217 - __main__ - INFO -    日期範圍: 2022-01-01 到 2022-12-31
+2025-08-13 18:13:33,217 - __main__ - INFO -    2023年: 12個月, 365筆記錄
+2025-08-13 18:13:33,217 - __main__ - INFO -    日期範圍: 2023-01-01 到 2023-12-31
+2025-08-13 18:13:33,217 - __main__ - INFO -    2024年: 12個月, 366筆記錄
+2025-08-13 18:13:33,217 - __main__ - INFO -    日期範圍: 2024-01-01 到 2024-12-31
+2025-08-13 18:13:33,217 - __main__ - INFO -    2025年: 12個月, 365筆記錄
+2025-08-13 18:13:33,217 - __main__ - INFO -    日期範圍: 2025-01-01 到 2025-12-31
+2025-08-13 18:13:33,219 - __main__ - INFO - ✅ 銷售事實表數據檢查完成：
+2025-08-13 18:13:33,219 - __main__ - INFO -    總銷售記錄: 3,000.0 筆
+2025-08-13 18:13:33,219 - __main__ - INFO -    總銷售金額: 151,414,913.60 元
+2025-08-13 18:13:33,219 - __main__ - INFO -    有銷售的月份: 48.0 個月
+2025-08-13 18:13:33,219 - __main__ - INFO - ✅ 產品數據: 5 個產品
+2025-08-13 18:13:33,219 - __main__ - INFO - ✅ 客戶數據: 4 個客戶
+2025-08-13 18:13:33,220 - __main__ - INFO - ✅ 員工數據: 3 個員工
+2025-08-13 18:13:33,220 - __main__ - INFO - ✅ 地區數據: 3 個地區
+2025-08-13 18:13:33,220 - __main__ - INFO - 🚀 開始同步向量資料庫...
+2025-08-13 18:13:33,220 - __main__ - INFO - 📦 同步產品數據...
+2025-08-13 18:13:33,276 - models.vector_database_manager - INFO - 成功插入 5 個向量到集合 'products'
+2025-08-13 18:13:33,276 - models.hybrid_data_manager - INFO - 成功同步 5 個產品到向量資料庫
+2025-08-13 18:13:33,276 - __main__ - INFO - 👥 同步客戶數據...
+2025-08-13 18:13:33,325 - models.vector_database_manager - INFO - 成功插入 4 個向量到集合 'customers'
+2025-08-13 18:13:33,325 - models.hybrid_data_manager - INFO - 成功同步 4 個客戶到向量資料庫
+2025-08-13 18:13:33,325 - __main__ - INFO - 💰 同步銷售事件數據...
+2025-08-13 18:13:33,688 - models.vector_database_manager - INFO - 成功插入 3000 個向量到集合 'sales_events'
+2025-08-13 18:13:33,689 - models.hybrid_data_manager - INFO - 成功同步 3000 個銷售事件到向量資料庫
+2025-08-13 18:13:33,689 - models.hybrid_data_manager - INFO - 數據時間範圍：2022-01-01 到 2025-12-31
+2025-08-13 18:13:33,692 - __main__ - INFO - ✅ 向量資料庫同步完成！
+2025-08-13 18:13:33,692 - __main__ - INFO - 🔍 檢查向量資料庫狀態...
+2025-08-13 18:13:33,693 - __main__ - INFO - ✅ 向量資料庫狀態檢查完成：
+2025-08-13 18:13:33,693 - __main__ - INFO -    產品集合: 0 個向量
+2025-08-13 18:13:33,693 - __main__ - INFO -    客戶集合: 0 個向量
+2025-08-13 18:13:33,693 - __main__ - INFO -    銷售事件集合: 0 個向量
+2025-08-13 18:13:33,693 - __main__ - INFO - ============================================================
+2025-08-13 18:13:33,693 - __main__ - INFO - 🎯 向量資料庫同步腳本執行完成！
+2025-08-13 18:13:33,693 - __main__ - INFO - ============================================================
